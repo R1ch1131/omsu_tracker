@@ -1,0 +1,26 @@
+{
+  "name": "ОмГУ Трекер — МММ-601-О-06",
+  "short_name": "ОмГУ Трекер",
+  "description": "Расписание, учебный план 1-го семестра и учёт лабораторных работ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

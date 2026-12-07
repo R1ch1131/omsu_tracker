@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/reconcileview.tsx","./src/components/scheduleview.tsx","./src/components/subjectdetailsheet.tsx","./src/components/subjectsview.tsx","./src/data/semester1.ts","./src/utils/backendapi.ts","./src/utils/date.ts","./src/utils/scheduleapi.ts","./src/utils/storage.ts"],"version":"5.8.3"}
